@@ -3,12 +3,15 @@
   "status": "ok",
   "frequency": "weekly",
   "observed_at": "2026-11-25",
-  "checked_at": "2026-11-28T00:14:17.857551+00:00",
+  "checked_at": "2026-11-29T08:10:53.778739+00:00",
   "indicators": [
     {
       "key": "fed_assets",
       "observed_at": "2026-11-25",
-      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WALCL",
+      "provider": "Board of Governors of the Federal Reserve System, H.4.1 Factors Affecting Reserve Balances",
+      "source_url": "https://www.federalreserve.gov/releases/h41/data/FRB_h41_xml.zip",
+      "retrieved_at": "2026-11-29T08:08:16.767457+00:00",
+      "source_unit": "million_usd",
       "status": "ok",
       "unit": "million_usd",
       "value": 6732044.0
@@ -16,7 +19,10 @@
     {
       "key": "tga",
       "observed_at": "2026-11-25",
-      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WDTGAL",
+      "provider": "U.S. Treasury, Bureau of the Fiscal Service, FiscalData Daily Treasury Statement",
+      "source_url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/operating_cash_balance?filter=record_date:eq:2026-11-25&page[size]=50",
+      "retrieved_at": "2026-11-29T08:10:53.629838+00:00",
+      "source_unit": "million_usd",
       "status": "ok",
       "unit": "million_usd",
       "value": 923563.0
@@ -24,7 +30,10 @@
     {
       "key": "rrp_overnight",
       "observed_at": "2026-11-25",
-      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RRPONTSYD",
+      "provider": "Federal Reserve Bank of New York, Markets Data API (reverse repo operations)",
+      "source_url": "https://markets.newyorkfed.org/api/rp/reverserepo/propositions/search.json?startDate=2026-11-15&endDate=2026-11-25",
+      "retrieved_at": "2026-11-29T08:10:53.778700+00:00",
+      "source_unit": "billion_usd",
       "status": "ok",
       "unit": "million_usd",
       "value": 300.0
@@ -36,6 +45,7 @@
     "observed_at": "2026-11-25",
     "value": 5808181.0,
     "formula": "fed_assets - tga - rrp_overnight",
-    "warning": "Derived same-day Fed liquidity proxy, not an official Federal Reserve statistic"
+    "warning": "Own-formula proxy from same-Wednesday primary-source inputs; not an official Federal Reserve statistic",
+    "attribution": "Board of Governors of the Federal Reserve System (H.4.1); U.S. Treasury FiscalData (DTS); Federal Reserve Bank of New York Markets Data API"
   }
 }
