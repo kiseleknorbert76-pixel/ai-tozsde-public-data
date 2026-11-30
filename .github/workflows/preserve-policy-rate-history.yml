@@ -1,0 +1,42 @@
+name: Preserve verified policy-rate history
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "official-sources.json"
+      - "scripts/preserve-policy-rate-history.py"
+      - ".github/workflows/preserve-policy-rate-history.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: preserve-policy-rate-history-main
+  cancel-in-progress: false
+
+jobs:
+  preserve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Keep last verified history when a feed is unavailable
+        run: python scripts/preserve-policy-rate-history.py official-sources.json
+      - name: Commit repair when needed
+        run: |
+          if git diff --quiet -- official-sources.json; then
+            echo "Verified history is present; no repair needed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add official-sources.json
+          git commit -m "data: preserve last verified policy-rate history"
+          git push
