@@ -14,7 +14,7 @@ import sys
 from pathlib import Path
 
 TARGETS = ("DFEDTARL", "DFEDTARU", "ECBDFR")
-DATE_RE = re.compile(r"^\\d{4}-\\d{2}-\\d{2}$")
+DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 
 def valid_history(history: object) -> bool:
@@ -91,7 +91,7 @@ def main() -> int:
         changed = True
 
     if changed:
-        path.write_text(json.dumps(current, ensure_ascii=False, separators=(",", ":")) + "\\n", encoding="utf-8")
+        path.write_text(json.dumps(current, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     return 0
 
 
