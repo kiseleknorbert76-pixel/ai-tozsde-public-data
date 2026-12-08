@@ -1,0 +1,325 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-08T20:02:14.005572+00:00",
+  "series": [
+    {
+      "id": "usa_output",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IPG3344S&cosd=2024-01-01",
+      "unit": "index_2022_sa",
+      "status": "ok",
+      "points": [
+        {
+          "period": "2024-01",
+          "value": 106.8891
+        },
+        {
+          "period": "2024-02",
+          "value": 106.5316
+        },
+        {
+          "period": "2024-03",
+          "value": 106.7493
+        },
+        {
+          "period": "2024-04",
+          "value": 112.2066
+        },
+        {
+          "period": "2024-05",
+          "value": 110.136
+        },
+        {
+          "period": "2024-06",
+          "value": 109.9426
+        },
+        {
+          "period": "2024-07",
+          "value": 109.276
+        },
+        {
+          "period": "2024-08",
+          "value": 113.0463
+        },
+        {
+          "period": "2024-09",
+          "value": 108.7822
+        },
+        {
+          "period": "2024-10",
+          "value": 111.5226
+        },
+        {
+          "period": "2024-11",
+          "value": 111.2621
+        },
+        {
+          "period": "2024-12",
+          "value": 111.2953
+        },
+        {
+          "period": "2025-01",
+          "value": 117.0196
+        },
+        {
+          "period": "2025-02",
+          "value": 117.793
+        },
+        {
+          "period": "2025-03",
+          "value": 115.8327
+        },
+        {
+          "period": "2025-04",
+          "value": 118.2013
+        },
+        {
+          "period": "2025-05",
+          "value": 117.5206
+        },
+        {
+          "period": "2025-06",
+          "value": 113.4058
+        },
+        {
+          "period": "2025-07",
+          "value": 120.9049
+        },
+        {
+          "period": "2025-08",
+          "value": 119.3835
+        },
+        {
+          "period": "2025-09",
+          "value": 116.5745
+        },
+        {
+          "period": "2025-10",
+          "value": 120.0897
+        },
+        {
+          "period": "2025-11",
+          "value": 120.6985
+        },
+        {
+          "period": "2025-12",
+          "value": 121.3195
+        },
+        {
+          "period": "2026-01",
+          "value": 125.1587
+        },
+        {
+          "period": "2026-02",
+          "value": 123.4595
+        },
+        {
+          "period": "2026-03",
+          "value": 120.6844
+        },
+        {
+          "period": "2026-04",
+          "value": 122.4359
+        },
+        {
+          "period": "2026-05",
+          "value": 126.6666
+        },
+        {
+          "period": "2026-06",
+          "value": 127.4866
+        },
+        {
+          "period": "2026-07",
+          "value": 131.1112
+        },
+        {
+          "period": "2026-08",
+          "value": 132.3969
+        },
+        {
+          "period": "2026-09",
+          "value": 131.6223
+        },
+        {
+          "period": "2026-10",
+          "value": 136.2966
+        }
+      ],
+      "verified_at": "2026-12-08T20:02:14.005572+00:00"
+    },
+    {
+      "id": "eu_output",
+      "source": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_inpr_m?lang=EN&geo=EU27_2020&nace_r2=C261&freq=M&indic_bt=PRD&s_adj=SCA&unit=I21&sinceTimePeriod=2024-01",
+      "unit": "index_2021_sca",
+      "status": "ok",
+      "points": [
+        {
+          "period": "2024-01",
+          "value": 112,
+          "flag": ""
+        },
+        {
+          "period": "2024-02",
+          "value": 100.1,
+          "flag": ""
+        },
+        {
+          "period": "2024-03",
+          "value": 104.4,
+          "flag": ""
+        },
+        {
+          "period": "2024-04",
+          "value": 106.2,
+          "flag": ""
+        },
+        {
+          "period": "2024-05",
+          "value": 105.5,
+          "flag": ""
+        },
+        {
+          "period": "2024-06",
+          "value": 106.5,
+          "flag": ""
+        },
+        {
+          "period": "2024-07",
+          "value": 100.9,
+          "flag": ""
+        },
+        {
+          "period": "2024-08",
+          "value": 102.6,
+          "flag": ""
+        },
+        {
+          "period": "2024-09",
+          "value": 105.7,
+          "flag": ""
+        },
+        {
+          "period": "2024-10",
+          "value": 104.5,
+          "flag": ""
+        },
+        {
+          "period": "2024-11",
+          "value": 105.8,
+          "flag": ""
+        },
+        {
+          "period": "2024-12",
+          "value": 109.1,
+          "flag": ""
+        },
+        {
+          "period": "2025-01",
+          "value": 107.1,
+          "flag": ""
+        },
+        {
+          "period": "2025-02",
+          "value": 112.8,
+          "flag": ""
+        },
+        {
+          "period": "2025-03",
+          "value": 109.3,
+          "flag": ""
+        },
+        {
+          "period": "2025-04",
+          "value": 108.3,
+          "flag": ""
+        },
+        {
+          "period": "2025-05",
+          "value": 112.1,
+          "flag": ""
+        },
+        {
+          "period": "2025-06",
+          "value": 111.5,
+          "flag": ""
+        },
+        {
+          "period": "2025-07",
+          "value": 111.9,
+          "flag": ""
+        },
+        {
+          "period": "2025-08",
+          "value": 113.9,
+          "flag": ""
+        },
+        {
+          "period": "2025-09",
+          "value": 111.9,
+          "flag": ""
+        },
+        {
+          "period": "2025-10",
+          "value": 108.4,
+          "flag": ""
+        },
+        {
+          "period": "2025-11",
+          "value": 112.6,
+          "flag": ""
+        },
+        {
+          "period": "2025-12",
+          "value": 112.1,
+          "flag": ""
+        },
+        {
+          "period": "2026-01",
+          "value": 105.4,
+          "flag": "i"
+        },
+        {
+          "period": "2026-02",
+          "value": 105.9,
+          "flag": "i"
+        },
+        {
+          "period": "2026-03",
+          "value": 114.8,
+          "flag": "i"
+        },
+        {
+          "period": "2026-04",
+          "value": 109.4,
+          "flag": "i"
+        },
+        {
+          "period": "2026-05",
+          "value": 112.9,
+          "flag": "i"
+        },
+        {
+          "period": "2026-06",
+          "value": 113.3,
+          "flag": "i"
+        },
+        {
+          "period": "2026-07",
+          "value": 115.9,
+          "flag": "i"
+        },
+        {
+          "period": "2026-08",
+          "value": 108.2,
+          "flag": "i"
+        },
+        {
+          "period": "2026-09",
+          "value": 114.1,
+          "flag": "i"
+        }
+      ],
+      "verified_at": "2026-12-08T20:02:14.005572+00:00"
+    }
+  ]
+}
