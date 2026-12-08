@@ -1,0 +1,563 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-08T19:24:05.018172+00:00",
+  "series": [
+    {
+      "id": "electronics",
+      "source": "https://www.census.gov/construction/c30/xlsx/privtime.xlsx",
+      "unit": "nominal_usd_bn_monthly",
+      "status": "ok",
+      "points": [
+        {
+          "period": "2024-01",
+          "value": 9.74,
+          "flag": ""
+        },
+        {
+          "period": "2024-02",
+          "value": 9.644,
+          "flag": ""
+        },
+        {
+          "period": "2024-03",
+          "value": 9.936,
+          "flag": ""
+        },
+        {
+          "period": "2024-04",
+          "value": 9.945,
+          "flag": ""
+        },
+        {
+          "period": "2024-05",
+          "value": 10.091,
+          "flag": ""
+        },
+        {
+          "period": "2024-06",
+          "value": 10.674,
+          "flag": ""
+        },
+        {
+          "period": "2024-07",
+          "value": 10.632,
+          "flag": ""
+        },
+        {
+          "period": "2024-08",
+          "value": 10.606,
+          "flag": ""
+        },
+        {
+          "period": "2024-09",
+          "value": 10.518,
+          "flag": ""
+        },
+        {
+          "period": "2024-10",
+          "value": 10.381,
+          "flag": ""
+        },
+        {
+          "period": "2024-11",
+          "value": 10.093,
+          "flag": ""
+        },
+        {
+          "period": "2024-12",
+          "value": 9.836,
+          "flag": ""
+        },
+        {
+          "period": "2025-01",
+          "value": 9.292,
+          "flag": ""
+        },
+        {
+          "period": "2025-02",
+          "value": 8.969,
+          "flag": ""
+        },
+        {
+          "period": "2025-03",
+          "value": 9.01,
+          "flag": ""
+        },
+        {
+          "period": "2025-04",
+          "value": 8.621,
+          "flag": ""
+        },
+        {
+          "period": "2025-05",
+          "value": 8.597,
+          "flag": ""
+        },
+        {
+          "period": "2025-06",
+          "value": 8.39,
+          "flag": ""
+        },
+        {
+          "period": "2025-07",
+          "value": 8.169,
+          "flag": ""
+        },
+        {
+          "period": "2025-08",
+          "value": 8.202,
+          "flag": ""
+        },
+        {
+          "period": "2025-09",
+          "value": 7.612,
+          "flag": ""
+        },
+        {
+          "period": "2025-10",
+          "value": 7.408,
+          "flag": ""
+        },
+        {
+          "period": "2025-11",
+          "value": 6.546,
+          "flag": ""
+        },
+        {
+          "period": "2025-12",
+          "value": 6.01,
+          "flag": ""
+        },
+        {
+          "period": "2026-01",
+          "value": 5.359,
+          "flag": ""
+        },
+        {
+          "period": "2026-02",
+          "value": 5.048,
+          "flag": ""
+        },
+        {
+          "period": "2026-03",
+          "value": 5.048,
+          "flag": ""
+        },
+        {
+          "period": "2026-04",
+          "value": 4.682,
+          "flag": ""
+        },
+        {
+          "period": "2026-05",
+          "value": 4.494,
+          "flag": ""
+        },
+        {
+          "period": "2026-06",
+          "value": 4.347,
+          "flag": ""
+        },
+        {
+          "period": "2026-07",
+          "value": 4.391,
+          "flag": ""
+        },
+        {
+          "period": "2026-08",
+          "value": 4.441,
+          "flag": "r"
+        },
+        {
+          "period": "2026-09",
+          "value": 4.448,
+          "flag": "r"
+        },
+        {
+          "period": "2026-10",
+          "value": 4.563,
+          "flag": "p"
+        }
+      ],
+      "verified_at": "2026-12-08T19:24:05.018172+00:00"
+    },
+    {
+      "id": "electric",
+      "source": "https://www.census.gov/construction/c30/xlsx/privtime.xlsx",
+      "unit": "nominal_usd_bn_monthly",
+      "status": "ok",
+      "points": [
+        {
+          "period": "2024-01",
+          "value": 9.679,
+          "flag": ""
+        },
+        {
+          "period": "2024-02",
+          "value": 9.846,
+          "flag": ""
+        },
+        {
+          "period": "2024-03",
+          "value": 10.117,
+          "flag": ""
+        },
+        {
+          "period": "2024-04",
+          "value": 10.124,
+          "flag": ""
+        },
+        {
+          "period": "2024-05",
+          "value": 10.236,
+          "flag": ""
+        },
+        {
+          "period": "2024-06",
+          "value": 10.208,
+          "flag": ""
+        },
+        {
+          "period": "2024-07",
+          "value": 10.209,
+          "flag": ""
+        },
+        {
+          "period": "2024-08",
+          "value": 10.456,
+          "flag": ""
+        },
+        {
+          "period": "2024-09",
+          "value": 10.554,
+          "flag": ""
+        },
+        {
+          "period": "2024-10",
+          "value": 10.56,
+          "flag": ""
+        },
+        {
+          "period": "2024-11",
+          "value": 10.586,
+          "flag": ""
+        },
+        {
+          "period": "2024-12",
+          "value": 10.466,
+          "flag": ""
+        },
+        {
+          "period": "2025-01",
+          "value": 10.298,
+          "flag": ""
+        },
+        {
+          "period": "2025-02",
+          "value": 10.348,
+          "flag": ""
+        },
+        {
+          "period": "2025-03",
+          "value": 10.594,
+          "flag": ""
+        },
+        {
+          "period": "2025-04",
+          "value": 10.624,
+          "flag": ""
+        },
+        {
+          "period": "2025-05",
+          "value": 10.653,
+          "flag": ""
+        },
+        {
+          "period": "2025-06",
+          "value": 10.669,
+          "flag": ""
+        },
+        {
+          "period": "2025-07",
+          "value": 10.691,
+          "flag": ""
+        },
+        {
+          "period": "2025-08",
+          "value": 10.7,
+          "flag": ""
+        },
+        {
+          "period": "2025-09",
+          "value": 10.909,
+          "flag": ""
+        },
+        {
+          "period": "2025-10",
+          "value": 10.865,
+          "flag": ""
+        },
+        {
+          "period": "2025-11",
+          "value": 10.834,
+          "flag": ""
+        },
+        {
+          "period": "2025-12",
+          "value": 10.856,
+          "flag": ""
+        },
+        {
+          "period": "2026-01",
+          "value": 10.577,
+          "flag": ""
+        },
+        {
+          "period": "2026-02",
+          "value": 10.755,
+          "flag": ""
+        },
+        {
+          "period": "2026-03",
+          "value": 10.924,
+          "flag": ""
+        },
+        {
+          "period": "2026-04",
+          "value": 10.962,
+          "flag": ""
+        },
+        {
+          "period": "2026-05",
+          "value": 11.237,
+          "flag": ""
+        },
+        {
+          "period": "2026-06",
+          "value": 11.625,
+          "flag": ""
+        },
+        {
+          "period": "2026-07",
+          "value": 11.965,
+          "flag": ""
+        },
+        {
+          "period": "2026-08",
+          "value": 12.275,
+          "flag": "r"
+        },
+        {
+          "period": "2026-09",
+          "value": 12.593,
+          "flag": "r"
+        },
+        {
+          "period": "2026-10",
+          "value": 12.657,
+          "flag": "p"
+        }
+      ],
+      "verified_at": "2026-12-08T19:24:05.018172+00:00"
+    },
+    {
+      "id": "generation",
+      "source": "https://www.eia.gov/totalenergy/data/browser/csv.php?tbl=T07.02A",
+      "unit": "twh_monthly",
+      "status": "ok",
+      "points": [
+        {
+          "period": "2024-01",
+          "value": 381.12190100000004,
+          "flag": ""
+        },
+        {
+          "period": "2024-02",
+          "value": 322.21434999999997,
+          "flag": ""
+        },
+        {
+          "period": "2024-03",
+          "value": 324.93809899999997,
+          "flag": ""
+        },
+        {
+          "period": "2024-04",
+          "value": 310.779623,
+          "flag": ""
+        },
+        {
+          "period": "2024-05",
+          "value": 348.485158,
+          "flag": ""
+        },
+        {
+          "period": "2024-06",
+          "value": 391.63198800000004,
+          "flag": ""
+        },
+        {
+          "period": "2024-07",
+          "value": 429.316641,
+          "flag": ""
+        },
+        {
+          "period": "2024-08",
+          "value": 423.126924,
+          "flag": ""
+        },
+        {
+          "period": "2024-09",
+          "value": 359.396571,
+          "flag": ""
+        },
+        {
+          "period": "2024-10",
+          "value": 333.980118,
+          "flag": ""
+        },
+        {
+          "period": "2024-11",
+          "value": 322.350871,
+          "flag": ""
+        },
+        {
+          "period": "2024-12",
+          "value": 361.292052,
+          "flag": ""
+        },
+        {
+          "period": "2025-01",
+          "value": 402.34540100000004,
+          "flag": ""
+        },
+        {
+          "period": "2025-02",
+          "value": 338.59166999999997,
+          "flag": ""
+        },
+        {
+          "period": "2025-03",
+          "value": 333.62894300000005,
+          "flag": ""
+        },
+        {
+          "period": "2025-04",
+          "value": 320.477905,
+          "flag": ""
+        },
+        {
+          "period": "2025-05",
+          "value": 344.033965,
+          "flag": ""
+        },
+        {
+          "period": "2025-06",
+          "value": 393.284833,
+          "flag": ""
+        },
+        {
+          "period": "2025-07",
+          "value": 446.319526,
+          "flag": ""
+        },
+        {
+          "period": "2025-08",
+          "value": 420.24183500000004,
+          "flag": ""
+        },
+        {
+          "period": "2025-09",
+          "value": 368.144844,
+          "flag": ""
+        },
+        {
+          "period": "2025-10",
+          "value": 345.253271,
+          "flag": ""
+        },
+        {
+          "period": "2025-11",
+          "value": 334.98560399999997,
+          "flag": ""
+        },
+        {
+          "period": "2025-12",
+          "value": 382.19380800000005,
+          "flag": ""
+        },
+        {
+          "period": "2026-01",
+          "value": 399.30175799999995,
+          "flag": ""
+        },
+        {
+          "period": "2026-02",
+          "value": 342.712913,
+          "flag": ""
+        },
+        {
+          "period": "2026-03",
+          "value": 349.451482,
+          "flag": ""
+        },
+        {
+          "period": "2026-04",
+          "value": 328.85521500000004,
+          "flag": ""
+        },
+        {
+          "period": "2026-05",
+          "value": 353.845022,
+          "flag": ""
+        },
+        {
+          "period": "2026-06",
+          "value": 397.56595899999996,
+          "flag": ""
+        },
+        {
+          "period": "2026-07",
+          "value": 451.966701,
+          "flag": ""
+        },
+        {
+          "period": "2026-08",
+          "value": 449.405555,
+          "flag": ""
+        }
+      ],
+      "verified_at": "2026-12-08T19:24:05.018172+00:00"
+    },
+    {
+      "id": "chips_awards",
+      "source": "https://www.nist.gov/chips/chips-program-office-awards",
+      "unit": "usd_million_announced",
+      "status": "ok",
+      "points": [
+        {
+          "id": "bosch",
+          "title": "Robert Bosch Semiconductor LLC (California)",
+          "value": 225,
+          "url": "https://www.nist.gov/chips/robert-bosch-semiconductor-llc-california-roseville",
+          "kind": "announced_direct_funding"
+        },
+        {
+          "id": "powerex",
+          "title": "Powerex (Pennsylvania)",
+          "value": 3,
+          "url": "https://www.nist.gov/chips/powerex-pennsylvania-youngwood-0",
+          "kind": "announced_direct_funding"
+        },
+        {
+          "id": "globalfoundries",
+          "title": "GlobalFoundries (New York)",
+          "value": 1450,
+          "url": "https://www.nist.gov/chips/globalfoundries-new-york-malta",
+          "kind": "announced_direct_funding"
+        }
+      ],
+      "verified_at": "2026-12-08T19:24:05.018172+00:00"
+    }
+  ]
+}
