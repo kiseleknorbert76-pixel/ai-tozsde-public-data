@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-08T21:57:02.128364+00:00",
+  "series": [
+    {
+      "id": "samsung_ds",
+      "source": "https://news.samsung.com/global/",
+      "unit": "krw_trillion_quarter_actual",
+      "status": "ok",
+      "points": [
+        {
+          "period": "2026-Q3",
+          "value": 27.2,
+          "source": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results",
+          "ytd": 52.8
+        }
+      ],
+      "verified_at": "2026-12-08T21:57:02.128364+00:00"
+    },
+    {
+      "id": "tsmc",
+      "source": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/f83780000ddc0c3b48e57a87eab6814c4ab35058/3Q26%20ManagementReport.pdf#page=5",
+      "unit": "usd_bn_quarter_actual",
+      "status": "manual",
+      "verified_at": "2026-12-08T21:55:00+00:00",
+      "points": [
+        {
+          "period": "2026-Q1",
+          "value": 11.1
+        },
+        {
+          "period": "2026-Q2",
+          "value": 15.7
+        },
+        {
+          "period": "2026-Q3",
+          "value": 13.84,
+          "ytd": 40.64
+        }
+      ]
+    }
+  ]
+}
