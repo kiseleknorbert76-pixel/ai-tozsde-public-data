@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-08T20:32:49.734650+00:00",
+  "series": [
+    {
+      "id": "japan_output",
+      "source": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040172363&fileKind=0",
+      "unit": "index_2020_sa",
+      "status": "ok",
+      "points": [
+        {
+          "period": "2024-01",
+          "value": 96.1,
+          "flag": ""
+        },
+        {
+          "period": "2024-02",
+          "value": 95.6,
+          "flag": ""
+        },
+        {
+          "period": "2024-03",
+          "value": 101.3,
+          "flag": ""
+        },
+        {
+          "period": "2024-04",
+          "value": 101.1,
+          "flag": ""
+        },
+        {
+          "period": "2024-05",
+          "value": 101.5,
+          "flag": ""
+        },
+        {
+          "period": "2024-06",
+          "value": 96.5,
+          "flag": ""
+        },
+        {
+          "period": "2024-07",
+          "value": 104.6,
+          "flag": ""
+        },
+        {
+          "period": "2024-08",
+          "value": 105.7,
+          "flag": ""
+        },
+        {
+          "period": "2024-09",
+          "value": 107.3,
+          "flag": ""
+        },
+        {
+          "period": "2024-10",
+          "value": 100.5,
+          "flag": ""
+        },
+        {
+          "period": "2024-11",
+          "value": 98.6,
+          "flag": ""
+        },
+        {
+          "period": "2024-12",
+          "value": 100.1,
+          "flag": ""
+        },
+        {
+          "period": "2025-01",
+          "value": 97.2,
+          "flag": ""
+        },
+        {
+          "period": "2025-02",
+          "value": 105.2,
+          "flag": ""
+        },
+        {
+          "period": "2025-03",
+          "value": 107.9,
+          "flag": ""
+        },
+        {
+          "period": "2025-04",
+          "value": 110.9,
+          "flag": ""
+        },
+        {
+          "period": "2025-05",
+          "value": 96.7,
+          "flag": ""
+        },
+        {
+          "period": "2025-06",
+          "value": 107.3,
+          "flag": ""
+        },
+        {
+          "period": "2025-07",
+          "value": 108,
+          "flag": ""
+        },
+        {
+          "period": "2025-08",
+          "value": 108.2,
+          "flag": ""
+        },
+        {
+          "period": "2025-09",
+          "value": 109.8,
+          "flag": ""
+        },
+        {
+          "period": "2025-10",
+          "value": 106.4,
+          "flag": ""
+        },
+        {
+          "period": "2025-11",
+          "value": 107.5,
+          "flag": ""
+        },
+        {
+          "period": "2025-12",
+          "value": 109.3,
+          "flag": ""
+        },
+        {
+          "period": "2026-01",
+          "value": 111.4,
+          "flag": ""
+        },
+        {
+          "period": "2026-02",
+          "value": 107.5,
+          "flag": ""
+        },
+        {
+          "period": "2026-03",
+          "value": 109.3,
+          "flag": ""
+        },
+        {
+          "period": "2026-04",
+          "value": 110.9,
+          "flag": ""
+        },
+        {
+          "period": "2026-05",
+          "value": 112.2,
+          "flag": ""
+        },
+        {
+          "period": "2026-06",
+          "value": 105.3,
+          "flag": ""
+        },
+        {
+          "period": "2026-07",
+          "value": 107.6,
+          "flag": ""
+        },
+        {
+          "period": "2026-08",
+          "value": 105.2,
+          "flag": ""
+        },
+        {
+          "period": "2026-09",
+          "value": 109.1,
+          "flag": ""
+        },
+        {
+          "period": "2026-10",
+          "value": 116.3,
+          "flag": "p"
+        }
+      ],
+      "verified_at": "2026-12-08T20:32:49.734650+00:00"
+    },
+    {
+      "id": "china_ic",
+      "source": "https://www.stats.gov.cn/english/PressRelease/",
+      "unit": "bn_pieces_monthly",
+      "status": "ok",
+      "points": [
+        {
+          "period": "2026-09",
+          "value": 54.3,
+          "yoy": 18.4,
+          "ytd": 442.8,
+          "ytd_yoy": 23.3,
+          "source": "https://www.stats.gov.cn/english/PressRelease/202610/t20261020_1965665.html"
+        },
+        {
+          "period": "2026-10",
+          "value": 53.2,
+          "yoy": 21.9,
+          "ytd": 497.6,
+          "ytd_yoy": 23,
+          "source": "https://www.stats.gov.cn/english/PressRelease/202611/t20261117_1965883.html"
+        }
+      ],
+      "verified_at": "2026-12-08T20:32:49.734650+00:00"
+    }
+  ]
+}
