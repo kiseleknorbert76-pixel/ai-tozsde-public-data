@@ -1,0 +1,1022 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-08T19:01:42.652222+00:00",
+  "series": [
+    {
+      "id": "epoch",
+      "source": "https://epoch.ai/data/data_centers/data_center_timelines.csv",
+      "status": "ok",
+      "points": [
+        {
+          "period": "2024-01-31",
+          "cost": 20.229,
+          "mw": 534,
+          "sites": 9,
+          "regions": {
+            "usa": {
+              "cost": 17.918,
+              "mw": 473,
+              "sites": 8
+            },
+            "china": {
+              "cost": 0,
+              "mw": 0,
+              "sites": 0
+            },
+            "other": {
+              "cost": 2.311,
+              "mw": 61,
+              "sites": 1
+            }
+          }
+        },
+        {
+          "period": "2024-02-29",
+          "cost": 20.229,
+          "mw": 534,
+          "sites": 9,
+          "regions": {
+            "usa": {
+              "cost": 17.918,
+              "mw": 473,
+              "sites": 8
+            },
+            "china": {
+              "cost": 0,
+              "mw": 0,
+              "sites": 0
+            },
+            "other": {
+              "cost": 2.311,
+              "mw": 61,
+              "sites": 1
+            }
+          }
+        },
+        {
+          "period": "2024-03-31",
+          "cost": 20.229,
+          "mw": 534,
+          "sites": 9,
+          "regions": {
+            "usa": {
+              "cost": 17.918,
+              "mw": 473,
+              "sites": 8
+            },
+            "china": {
+              "cost": 0,
+              "mw": 0,
+              "sites": 0
+            },
+            "other": {
+              "cost": 2.311,
+              "mw": 61,
+              "sites": 1
+            }
+          }
+        },
+        {
+          "period": "2024-04-30",
+          "cost": 31.859,
+          "mw": 841,
+          "sites": 13,
+          "regions": {
+            "usa": {
+              "cost": 29.548,
+              "mw": 780,
+              "sites": 12
+            },
+            "china": {
+              "cost": 0,
+              "mw": 0,
+              "sites": 0
+            },
+            "other": {
+              "cost": 2.311,
+              "mw": 61,
+              "sites": 1
+            }
+          }
+        },
+        {
+          "period": "2024-05-31",
+          "cost": 33.639,
+          "mw": 888,
+          "sites": 14,
+          "regions": {
+            "usa": {
+              "cost": 31.328,
+              "mw": 827,
+              "sites": 13
+            },
+            "china": {
+              "cost": 0,
+              "mw": 0,
+              "sites": 0
+            },
+            "other": {
+              "cost": 2.311,
+              "mw": 61,
+              "sites": 1
+            }
+          }
+        },
+        {
+          "period": "2024-06-30",
+          "cost": 35.42,
+          "mw": 935,
+          "sites": 14,
+          "regions": {
+            "usa": {
+              "cost": 33.109,
+              "mw": 874,
+              "sites": 13
+            },
+            "china": {
+              "cost": 0,
+              "mw": 0,
+              "sites": 0
+            },
+            "other": {
+              "cost": 2.311,
+              "mw": 61,
+              "sites": 1
+            }
+          }
+        },
+        {
+          "period": "2024-07-31",
+          "cost": 38.147,
+          "mw": 1007,
+          "sites": 16,
+          "regions": {
+            "usa": {
+              "cost": 35.836,
+              "mw": 946,
+              "sites": 15
+            },
+            "china": {
+              "cost": 0,
+              "mw": 0,
+              "sites": 0
+            },
+            "other": {
+              "cost": 2.311,
+              "mw": 61,
+              "sites": 1
+            }
+          }
+        },
+        {
+          "period": "2024-08-31",
+          "cost": 45.459,
+          "mw": 1200,
+          "sites": 17,
+          "regions": {
+            "usa": {
+              "cost": 43.148,
+              "mw": 1139,
+              "sites": 16
+            },
+            "china": {
+              "cost": 0,
+              "mw": 0,
+              "sites": 0
+            },
+            "other": {
+              "cost": 2.311,
+              "mw": 61,
+              "sites": 1
+            }
+          }
+        },
+        {
+          "period": "2024-09-30",
+          "cost": 52.315,
+          "mw": 1381,
+          "sites": 17,
+          "regions": {
+            "usa": {
+              "cost": 50.004,
+              "mw": 1320,
+              "sites": 16
+            },
+            "china": {
+              "cost": 0,
+              "mw": 0,
+              "sites": 0
+            },
+            "other": {
+              "cost": 2.311,
+              "mw": 61,
+              "sites": 1
+            }
+          }
+        },
+        {
+          "period": "2024-10-31",
+          "cost": 57.05,
+          "mw": 1506,
+          "sites": 19,
+          "regions": {
+            "usa": {
+              "cost": 53.224,
+              "mw": 1405,
+              "sites": 17
+            },
+            "china": {
+              "cost": 0,
+              "mw": 0,
+              "sites": 0
+            },
+            "other": {
+              "cost": 3.826,
+              "mw": 101,
+              "sites": 2
+            }
+          }
+        },
+        {
+          "period": "2024-11-30",
+          "cost": 70.158,
+          "mw": 1852,
+          "sites": 20,
+          "regions": {
+            "usa": {
+              "cost": 64.324,
+              "mw": 1698,
+              "sites": 18
+            },
+            "china": {
+              "cost": 0,
+              "mw": 0,
+              "sites": 0
+            },
+            "other": {
+              "cost": 5.834,
+              "mw": 154,
+              "sites": 2
+            }
+          }
+        },
+        {
+          "period": "2024-12-31",
+          "cost": 76.484,
+          "mw": 2019,
+          "sites": 23,
+          "regions": {
+            "usa": {
+              "cost": 68.604,
+              "mw": 1811,
+              "sites": 19
+            },
+            "china": {
+              "cost": 0.152,
+              "mw": 4,
+              "sites": 1
+            },
+            "other": {
+              "cost": 7.728,
+              "mw": 204,
+              "sites": 3
+            }
+          }
+        },
+        {
+          "period": "2025-01-31",
+          "cost": 79.703,
+          "mw": 2104,
+          "sites": 24,
+          "regions": {
+            "usa": {
+              "cost": 70.157,
+              "mw": 1852,
+              "sites": 19
+            },
+            "china": {
+              "cost": 1.818,
+              "mw": 48,
+              "sites": 2
+            },
+            "other": {
+              "cost": 7.728,
+              "mw": 204,
+              "sites": 3
+            }
+          }
+        },
+        {
+          "period": "2025-02-28",
+          "cost": 90.171,
+          "mw": 2380.33,
+          "sites": 26,
+          "regions": {
+            "usa": {
+              "cost": 80.625,
+              "mw": 2128.33,
+              "sites": 21
+            },
+            "china": {
+              "cost": 1.818,
+              "mw": 48,
+              "sites": 2
+            },
+            "other": {
+              "cost": 7.728,
+              "mw": 204,
+              "sites": 3
+            }
+          }
+        },
+        {
+          "period": "2025-03-31",
+          "cost": 101.953,
+          "mw": 2691.33,
+          "sites": 27,
+          "regions": {
+            "usa": {
+              "cost": 89.603,
+              "mw": 2365.33,
+              "sites": 22
+            },
+            "china": {
+              "cost": 4.622,
+              "mw": 122,
+              "sites": 2
+            },
+            "other": {
+              "cost": 7.728,
+              "mw": 204,
+              "sites": 3
+            }
+          }
+        },
+        {
+          "period": "2025-04-30",
+          "cost": 105.249,
+          "mw": 2778.33,
+          "sites": 27,
+          "regions": {
+            "usa": {
+              "cost": 92.899,
+              "mw": 2452.33,
+              "sites": 22
+            },
+            "china": {
+              "cost": 4.622,
+              "mw": 122,
+              "sites": 2
+            },
+            "other": {
+              "cost": 7.728,
+              "mw": 204,
+              "sites": 3
+            }
+          }
+        },
+        {
+          "period": "2025-05-31",
+          "cost": 111.689,
+          "mw": 2948.33,
+          "sites": 29,
+          "regions": {
+            "usa": {
+              "cost": 93.202,
+              "mw": 2460.33,
+              "sites": 23
+            },
+            "china": {
+              "cost": 4.622,
+              "mw": 122,
+              "sites": 2
+            },
+            "other": {
+              "cost": 13.865,
+              "mw": 366,
+              "sites": 4
+            }
+          }
+        },
+        {
+          "period": "2025-06-30",
+          "cost": 149.927,
+          "mw": 3957.73,
+          "sites": 32,
+          "regions": {
+            "usa": {
+              "cost": 129.834,
+              "mw": 3427.33,
+              "sites": 25
+            },
+            "china": {
+              "cost": 6.228,
+              "mw": 164.4,
+              "sites": 3
+            },
+            "other": {
+              "cost": 13.865,
+              "mw": 366,
+              "sites": 4
+            }
+          }
+        },
+        {
+          "period": "2025-07-31",
+          "cost": 158.715,
+          "mw": 4189.73,
+          "sites": 35,
+          "regions": {
+            "usa": {
+              "cost": 135.592,
+              "mw": 3579.33,
+              "sites": 26
+            },
+            "china": {
+              "cost": 7.667,
+              "mw": 202.4,
+              "sites": 4
+            },
+            "other": {
+              "cost": 15.456,
+              "mw": 408,
+              "sites": 5
+            }
+          }
+        },
+        {
+          "period": "2025-08-31",
+          "cost": 162.238,
+          "mw": 4282.73,
+          "sites": 36,
+          "regions": {
+            "usa": {
+              "cost": 138.509,
+              "mw": 3656.33,
+              "sites": 27
+            },
+            "china": {
+              "cost": 8.273,
+              "mw": 218.4,
+              "sites": 4
+            },
+            "other": {
+              "cost": 15.456,
+              "mw": 408,
+              "sites": 5
+            }
+          }
+        },
+        {
+          "period": "2025-09-30",
+          "cost": 176.33,
+          "mw": 4654.73,
+          "sites": 40,
+          "regions": {
+            "usa": {
+              "cost": 146.048,
+              "mw": 3855.33,
+              "sites": 29
+            },
+            "china": {
+              "cost": 11.493,
+              "mw": 303.4,
+              "sites": 5
+            },
+            "other": {
+              "cost": 18.789,
+              "mw": 496,
+              "sites": 6
+            }
+          }
+        },
+        {
+          "period": "2025-10-31",
+          "cost": 213.037,
+          "mw": 5623.73,
+          "sites": 45,
+          "regions": {
+            "usa": {
+              "cost": 182.717,
+              "mw": 4823.33,
+              "sites": 34
+            },
+            "china": {
+              "cost": 11.531,
+              "mw": 304.4,
+              "sites": 5
+            },
+            "other": {
+              "cost": 18.789,
+              "mw": 496,
+              "sites": 6
+            }
+          }
+        },
+        {
+          "period": "2025-11-30",
+          "cost": 225.501,
+          "mw": 5952.73,
+          "sites": 46,
+          "regions": {
+            "usa": {
+              "cost": 187.945,
+              "mw": 4961.33,
+              "sites": 34
+            },
+            "china": {
+              "cost": 18.009,
+              "mw": 475.4,
+              "sites": 5
+            },
+            "other": {
+              "cost": 19.547,
+              "mw": 516,
+              "sites": 7
+            }
+          }
+        },
+        {
+          "period": "2025-12-31",
+          "cost": 256.754,
+          "mw": 6777.73,
+          "sites": 48,
+          "regions": {
+            "usa": {
+              "cost": 217.304,
+              "mw": 5736.33,
+              "sites": 36
+            },
+            "china": {
+              "cost": 19.903,
+              "mw": 525.4,
+              "sites": 5
+            },
+            "other": {
+              "cost": 19.547,
+              "mw": 516,
+              "sites": 7
+            }
+          }
+        },
+        {
+          "period": "2026-01-31",
+          "cost": 282.37,
+          "mw": 7453.928,
+          "sites": 49,
+          "regions": {
+            "usa": {
+              "cost": 229.502,
+              "mw": 6058.33,
+              "sites": 36
+            },
+            "china": {
+              "cost": 23.085,
+              "mw": 609.4,
+              "sites": 5
+            },
+            "other": {
+              "cost": 29.783,
+              "mw": 786.198,
+              "sites": 8
+            }
+          }
+        },
+        {
+          "period": "2026-02-28",
+          "cost": 288.885,
+          "mw": 7625.928,
+          "sites": 52,
+          "regions": {
+            "usa": {
+              "cost": 236.017,
+              "mw": 6230.33,
+              "sites": 39
+            },
+            "china": {
+              "cost": 23.085,
+              "mw": 609.4,
+              "sites": 5
+            },
+            "other": {
+              "cost": 29.783,
+              "mw": 786.198,
+              "sites": 8
+            }
+          }
+        },
+        {
+          "period": "2026-03-31",
+          "cost": 320.782,
+          "mw": 8467.928,
+          "sites": 56,
+          "regions": {
+            "usa": {
+              "cost": 260.83,
+              "mw": 6885.33,
+              "sites": 42
+            },
+            "china": {
+              "cost": 25.813,
+              "mw": 681.4,
+              "sites": 6
+            },
+            "other": {
+              "cost": 34.139,
+              "mw": 901.198,
+              "sites": 8
+            }
+          }
+        },
+        {
+          "period": "2026-04-30",
+          "cost": 354.615,
+          "mw": 9361.038,
+          "sites": 61,
+          "regions": {
+            "usa": {
+              "cost": 291.742,
+              "mw": 7701.33,
+              "sites": 45
+            },
+            "china": {
+              "cost": 25.813,
+              "mw": 681.4,
+              "sites": 6
+            },
+            "other": {
+              "cost": 37.06,
+              "mw": 978.308,
+              "sites": 10
+            }
+          }
+        },
+        {
+          "period": "2026-05-31",
+          "cost": 396.49,
+          "mw": 10466.438,
+          "sites": 65,
+          "regions": {
+            "usa": {
+              "cost": 331.442,
+              "mw": 8749.33,
+              "sites": 49
+            },
+            "china": {
+              "cost": 27.495,
+              "mw": 725.8,
+              "sites": 6
+            },
+            "other": {
+              "cost": 37.553,
+              "mw": 991.308,
+              "sites": 10
+            }
+          }
+        },
+        {
+          "period": "2026-06-30",
+          "cost": 465.816,
+          "mw": 12296.489,
+          "sites": 71,
+          "regions": {
+            "usa": {
+              "cost": 394.175,
+              "mw": 10405.33,
+              "sites": 54
+            },
+            "china": {
+              "cost": 27.495,
+              "mw": 725.8,
+              "sites": 6
+            },
+            "other": {
+              "cost": 44.146,
+              "mw": 1165.359,
+              "sites": 11
+            }
+          }
+        },
+        {
+          "period": "2026-07-31",
+          "cost": 483.999,
+          "mw": 12776.489,
+          "sites": 72,
+          "regions": {
+            "usa": {
+              "cost": 409.176,
+              "mw": 10801.33,
+              "sites": 55
+            },
+            "china": {
+              "cost": 30.677,
+              "mw": 809.8,
+              "sites": 6
+            },
+            "other": {
+              "cost": 44.146,
+              "mw": 1165.359,
+              "sites": 11
+            }
+          }
+        },
+        {
+          "period": "2026-08-31",
+          "cost": 515.217,
+          "mw": 13600.589,
+          "sites": 78,
+          "regions": {
+            "usa": {
+              "cost": 435.693,
+              "mw": 11501.33,
+              "sites": 60
+            },
+            "china": {
+              "cost": 33.825,
+              "mw": 892.9,
+              "sites": 6
+            },
+            "other": {
+              "cost": 45.699,
+              "mw": 1206.359,
+              "sites": 12
+            }
+          }
+        },
+        {
+          "period": "2026-09-30",
+          "cost": 546.251,
+          "mw": 14419.81,
+          "sites": 78,
+          "regions": {
+            "usa": {
+              "cost": 462.968,
+              "mw": 12221.33,
+              "sites": 60
+            },
+            "china": {
+              "cost": 33.825,
+              "mw": 892.9,
+              "sites": 6
+            },
+            "other": {
+              "cost": 49.458,
+              "mw": 1305.58,
+              "sites": 12
+            }
+          }
+        },
+        {
+          "period": "2026-10-31",
+          "cost": 575.997,
+          "mw": 15205.032,
+          "sites": 78,
+          "regions": {
+            "usa": {
+              "cost": 480.129,
+              "mw": 12674.33,
+              "sites": 60
+            },
+            "china": {
+              "cost": 33.825,
+              "mw": 892.9,
+              "sites": 6
+            },
+            "other": {
+              "cost": 62.043,
+              "mw": 1637.802,
+              "sites": 12
+            }
+          }
+        },
+        {
+          "period": "2026-11-30",
+          "cost": 599.862,
+          "mw": 15835.032,
+          "sites": 79,
+          "regions": {
+            "usa": {
+              "cost": 497.971,
+              "mw": 13145.33,
+              "sites": 60
+            },
+            "china": {
+              "cost": 39.848,
+              "mw": 1051.9,
+              "sites": 7
+            },
+            "other": {
+              "cost": 62.043,
+              "mw": 1637.802,
+              "sites": 12
+            }
+          }
+        },
+        {
+          "period": "2026-12-08",
+          "cost": 616.91,
+          "mw": 16285.032,
+          "sites": 81,
+          "regions": {
+            "usa": {
+              "cost": 507.442,
+              "mw": 13395.33,
+              "sites": 61
+            },
+            "china": {
+              "cost": 39.848,
+              "mw": 1051.9,
+              "sites": 7
+            },
+            "other": {
+              "cost": 69.62,
+              "mw": 1837.802,
+              "sites": 13
+            }
+          }
+        }
+      ],
+      "catalog_sites": 101,
+      "latest_source_date": "2026-12-01",
+      "verified_at": "2026-12-08T19:01:42.652222+00:00"
+    },
+    {
+      "id": "census",
+      "source": "https://www.census.gov/construction/c30/xlsx/privtime.xlsx",
+      "status": "ok",
+      "points": [
+        {
+          "period": "2024-01",
+          "value": 2.104,
+          "flag": ""
+        },
+        {
+          "period": "2024-02",
+          "value": 2.17,
+          "flag": ""
+        },
+        {
+          "period": "2024-03",
+          "value": 2.447,
+          "flag": ""
+        },
+        {
+          "period": "2024-04",
+          "value": 2.359,
+          "flag": ""
+        },
+        {
+          "period": "2024-05",
+          "value": 2.74,
+          "flag": ""
+        },
+        {
+          "period": "2024-06",
+          "value": 3.007,
+          "flag": ""
+        },
+        {
+          "period": "2024-07",
+          "value": 3.123,
+          "flag": ""
+        },
+        {
+          "period": "2024-08",
+          "value": 3.235,
+          "flag": ""
+        },
+        {
+          "period": "2024-09",
+          "value": 3.287,
+          "flag": ""
+        },
+        {
+          "period": "2024-10",
+          "value": 3.37,
+          "flag": ""
+        },
+        {
+          "period": "2024-11",
+          "value": 3.333,
+          "flag": ""
+        },
+        {
+          "period": "2024-12",
+          "value": 3.622,
+          "flag": ""
+        },
+        {
+          "period": "2025-01",
+          "value": 3.592,
+          "flag": ""
+        },
+        {
+          "period": "2025-02",
+          "value": 3.554,
+          "flag": ""
+        },
+        {
+          "period": "2025-03",
+          "value": 3.784,
+          "flag": ""
+        },
+        {
+          "period": "2025-04",
+          "value": 4.422,
+          "flag": ""
+        },
+        {
+          "period": "2025-05",
+          "value": 4.11,
+          "flag": ""
+        },
+        {
+          "period": "2025-06",
+          "value": 4.013,
+          "flag": ""
+        },
+        {
+          "period": "2025-07",
+          "value": 4.133,
+          "flag": ""
+        },
+        {
+          "period": "2025-08",
+          "value": 4.312,
+          "flag": ""
+        },
+        {
+          "period": "2025-09",
+          "value": 4.43,
+          "flag": ""
+        },
+        {
+          "period": "2025-10",
+          "value": 4.573,
+          "flag": ""
+        },
+        {
+          "period": "2025-11",
+          "value": 4.326,
+          "flag": ""
+        },
+        {
+          "period": "2025-12",
+          "value": 4.488,
+          "flag": ""
+        },
+        {
+          "period": "2026-01",
+          "value": 4.477,
+          "flag": ""
+        },
+        {
+          "period": "2026-02",
+          "value": 4.466,
+          "flag": ""
+        },
+        {
+          "period": "2026-03",
+          "value": 4.781,
+          "flag": ""
+        },
+        {
+          "period": "2026-04",
+          "value": 5.198,
+          "flag": ""
+        },
+        {
+          "period": "2026-05",
+          "value": 5.627,
+          "flag": ""
+        },
+        {
+          "period": "2026-06",
+          "value": 6.244,
+          "flag": ""
+        },
+        {
+          "period": "2026-07",
+          "value": 6.988,
+          "flag": ""
+        },
+        {
+          "period": "2026-08",
+          "value": 7.906,
+          "flag": "r"
+        },
+        {
+          "period": "2026-09",
+          "value": 8.592,
+          "flag": "r"
+        },
+        {
+          "period": "2026-10",
+          "value": 9.128,
+          "flag": "p"
+        }
+      ],
+      "verified_at": "2026-12-08T19:01:42.652222+00:00"
+    }
+  ]
+}
