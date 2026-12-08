@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-08T21:42:35.708726+00:00",
+  "series": [
+    {
+      "id": "eu",
+      "source": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sbs_ovw_act?lang=EN&geo=EU27_2020&nace_r2=C261&indic_sbs=GRSINV_TNCA_MEUR&sinceTimePeriod=2021",
+      "unit": "eur_bn_tangible",
+      "status": "ok",
+      "points": [
+        {
+          "period": "2024",
+          "value": 6,
+          "flag": "e"
+        }
+      ],
+      "verified_at": "2026-12-08T21:42:35.708726+00:00"
+    },
+    {
+      "id": "fra",
+      "source": "https://stat.unido.org/portal/dataset/getDataset/INDSTAT/4",
+      "unit": "eur_bn_tangible",
+      "status": "ok",
+      "points": [
+        {
+          "period": "2021",
+          "value": 0.92634,
+          "flag": "break"
+        },
+        {
+          "period": "2022",
+          "value": 1.26931,
+          "flag": ""
+        },
+        {
+          "period": "2023",
+          "value": 1.41395,
+          "flag": ""
+        }
+      ],
+      "verified_at": "2026-12-08T21:42:35.708726+00:00"
+    },
+    {
+      "id": "deu",
+      "source": "https://stat.unido.org/portal/dataset/getDataset/INDSTAT/4",
+      "unit": "eur_bn_tangible",
+      "status": "ok",
+      "points": [
+        {
+          "period": "2021",
+          "value": 1.8449,
+          "flag": "break"
+        },
+        {
+          "period": "2022",
+          "value": 2.12536,
+          "flag": ""
+        },
+        {
+          "period": "2023",
+          "value": 1.66936,
+          "flag": ""
+        }
+      ],
+      "verified_at": "2026-12-08T21:42:35.708726+00:00"
+    },
+    {
+      "id": "nld",
+      "source": "https://stat.unido.org/portal/dataset/getDataset/INDSTAT/4",
+      "unit": "eur_bn_tangible",
+      "status": "ok",
+      "points": [
+        {
+          "period": "2021",
+          "value": 0.09675,
+          "flag": "break"
+        },
+        {
+          "period": "2022",
+          "value": 0.15288,
+          "flag": ""
+        },
+        {
+          "period": "2023",
+          "value": 0.11477,
+          "flag": ""
+        }
+      ],
+      "verified_at": "2026-12-08T21:42:35.708726+00:00"
+    },
+    {
+      "id": "kor",
+      "source": "https://stat.unido.org/portal/dataset/getDataset/INDSTAT/4",
+      "unit": "krw_bn_excludes_ip",
+      "status": "ok",
+      "points": [
+        {
+          "period": "2021",
+          "value": 53251.893,
+          "flag": ""
+        },
+        {
+          "period": "2022",
+          "value": 65502.217,
+          "flag": ""
+        },
+        {
+          "period": "2023",
+          "value": 48604.126,
+          "flag": ""
+        }
+      ],
+      "verified_at": "2026-12-08T21:42:35.708726+00:00"
+    },
+    {
+      "id": "usa",
+      "source": "https://stat.unido.org/portal/dataset/getDataset/INDSTAT/4",
+      "unit": "usd_bn_gfcf",
+      "status": "ok",
+      "points": [
+        {
+          "period": "2021",
+          "value": 6.513015,
+          "flag": ""
+        }
+      ],
+      "verified_at": "2026-12-08T21:42:35.708726+00:00"
+    }
+  ]
+}
