@@ -1,0 +1,261 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-08T19:33:39.851516+00:00",
+  "series": [
+    {
+      "id": "regional_generation",
+      "source": "https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv",
+      "unit": "twh_monthly",
+      "status": "ok",
+      "points": [
+        {
+          "period": "2024-01",
+          "usa": 385.674,
+          "eu": 251.181,
+          "china": 793.049
+        },
+        {
+          "period": "2024-02",
+          "usa": 327.515,
+          "eu": 222.162,
+          "china": 764.025
+        },
+        {
+          "period": "2024-03",
+          "usa": 332.025,
+          "eu": 223.746,
+          "china": 792.072
+        },
+        {
+          "period": "2024-04",
+          "usa": 318.491,
+          "eu": 205.205,
+          "china": 737.484
+        },
+        {
+          "period": "2024-05",
+          "usa": 356.896,
+          "eu": 200.616,
+          "china": 774.054
+        },
+        {
+          "period": "2024-06",
+          "usa": 399.964,
+          "eu": 198.748,
+          "china": 823.149
+        },
+        {
+          "period": "2024-07",
+          "usa": 437.809,
+          "eu": 214.318,
+          "china": 940.526
+        },
+        {
+          "period": "2024-08",
+          "usa": 431.283,
+          "eu": 206.792,
+          "china": 966.489
+        },
+        {
+          "period": "2024-09",
+          "usa": 366.842,
+          "eu": 199.851,
+          "china": 852.897
+        },
+        {
+          "period": "2024-10",
+          "usa": 340.672,
+          "eu": 211.071,
+          "china": 780.869
+        },
+        {
+          "period": "2024-11",
+          "usa": 327.703,
+          "eu": 223.817,
+          "china": 793.613
+        },
+        {
+          "period": "2024-12",
+          "usa": 366.164,
+          "eu": 238.562,
+          "china": 893.243
+        },
+        {
+          "period": "2025-01",
+          "usa": 407.389,
+          "eu": 251.575,
+          "china": 834.448
+        },
+        {
+          "period": "2025-02",
+          "usa": 344.231,
+          "eu": 225.855,
+          "china": 742.576
+        },
+        {
+          "period": "2025-03",
+          "usa": 341.36,
+          "eu": 230.116,
+          "china": 832.036
+        },
+        {
+          "period": "2025-04",
+          "usa": 329.092,
+          "eu": 201.774,
+          "china": 774.601
+        },
+        {
+          "period": "2025-05",
+          "usa": 353.161,
+          "eu": 201.67,
+          "china": 808.136
+        },
+        {
+          "period": "2025-06",
+          "usa": 402.446,
+          "eu": 204.731,
+          "china": 871.837
+        },
+        {
+          "period": "2025-07",
+          "usa": 455.769,
+          "eu": 214.695,
+          "china": 1012.221
+        },
+        {
+          "period": "2025-08",
+          "usa": 429.216,
+          "eu": 203.938,
+          "china": 1013.692
+        },
+        {
+          "period": "2025-09",
+          "usa": 376.082,
+          "eu": 200.958,
+          "china": 892.247
+        },
+        {
+          "period": "2025-10",
+          "usa": 352.575,
+          "eu": 218.032,
+          "china": 854.415
+        },
+        {
+          "period": "2025-11",
+          "usa": 340.817,
+          "eu": 226.4,
+          "china": 839.532
+        },
+        {
+          "period": "2025-12",
+          "usa": 387.652,
+          "eu": 241.349,
+          "china": 915.653
+        },
+        {
+          "period": "2026-01",
+          "usa": 405.348,
+          "eu": 264.512,
+          "china": 851.301
+        },
+        {
+          "period": "2026-02",
+          "usa": 349.055,
+          "eu": 232.102,
+          "china": 812.063
+        },
+        {
+          "period": "2026-03",
+          "usa": 357.608,
+          "eu": 234.733,
+          "china": 860.924
+        },
+        {
+          "period": "2026-04",
+          "usa": 340.315,
+          "eu": 208.734,
+          "china": 810.399
+        },
+        {
+          "period": "2026-05",
+          "usa": 365.153,
+          "eu": 205.524,
+          "china": 859.929
+        },
+        {
+          "period": "2026-06",
+          "usa": 410.15,
+          "eu": 210.262,
+          "china": 908.602
+        },
+        {
+          "period": "2026-07",
+          "usa": 464.354,
+          "eu": 224.617,
+          "china": 1026.286
+        },
+        {
+          "period": "2026-08",
+          "usa": 459.485,
+          "eu": 215.17,
+          "china": 1022.708
+        },
+        {
+          "period": "2026-09",
+          "usa": 403.682,
+          "eu": 207.594,
+          "china": 900.225
+        },
+        {
+          "period": "2026-10",
+          "usa": 354.358,
+          "eu": 216.686,
+          "china": 860.346
+        }
+      ],
+      "regions": {
+        "china": [
+          "China",
+          "CHN",
+          "Country or economy"
+        ],
+        "eu": [
+          "EU",
+          "",
+          "Region"
+        ],
+        "usa": [
+          "United States",
+          "USA",
+          "Country or economy"
+        ]
+      },
+      "latest_by_region": {
+        "usa": "2026-10",
+        "eu": "2026-11",
+        "china": "2026-10"
+      },
+      "verified_at": "2026-12-08T19:33:39.851516+00:00"
+    },
+    {
+      "id": "gao_disbursement",
+      "source": "https://files.gao.gov/reports/GAO-26-109121/index.html",
+      "unit": "usd_bn_cumulative_paid",
+      "status": "ok",
+      "points": [
+        {
+          "period": "2025-07",
+          "value": 6,
+          "source": "https://files.gao.gov/reports/GAO-26-107882/index.html"
+        },
+        {
+          "period": "2026-04",
+          "value": 13.1,
+          "awarded": 31.2,
+          "source": "https://files.gao.gov/reports/GAO-26-109121/index.html"
+        }
+      ],
+      "verified_at": "2026-12-08T19:33:39.851516+00:00"
+    }
+  ]
+}
