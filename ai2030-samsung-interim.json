@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-09",
+  "id": "samsung_ds",
+  "unit": "krw_100m_ytd",
+  "method": "interim_report_ytd_difference",
+  "status": "manual",
+  "points": [
+    {
+      "period": "2026-Q1",
+      "ytd": 101927,
+      "source": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_1Q_Interim_Report.pdf#page=10"
+    },
+    {
+      "period": "2026-Q2",
+      "ytd": 256030,
+      "source": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_Half_Interim_Report.pdf#page=22"
+    },
+    {
+      "period": "2026-Q3",
+      "ytd": 527509,
+      "source": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_3Q_Interim_Report.pdf#page=10"
+    }
+  ]
+}
