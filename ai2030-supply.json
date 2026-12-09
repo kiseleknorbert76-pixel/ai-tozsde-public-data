@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-08T19:24:05.018172+00:00",
+  "checked_at": "2026-12-09T22:42:22.323489+00:00",
   "series": [
     {
       "id": "electronics",
@@ -179,7 +179,7 @@
           "flag": "p"
         }
       ],
-      "verified_at": "2026-12-08T19:24:05.018172+00:00"
+      "verified_at": "2026-12-09T22:42:22.323489+00:00"
     },
     {
       "id": "electric",
@@ -358,7 +358,7 @@
           "flag": "p"
         }
       ],
-      "verified_at": "2026-12-08T19:24:05.018172+00:00"
+      "verified_at": "2026-12-09T22:42:22.323489+00:00"
     },
     {
       "id": "generation",
@@ -527,7 +527,7 @@
           "flag": ""
         }
       ],
-      "verified_at": "2026-12-08T19:24:05.018172+00:00"
+      "verified_at": "2026-12-09T22:42:22.323489+00:00"
     },
     {
       "id": "chips_awards",
@@ -538,26 +538,26 @@
         {
           "id": "bosch",
           "title": "Robert Bosch Semiconductor LLC (California)",
-          "value": 225,
+          "value": 225.0,
           "url": "https://www.nist.gov/chips/robert-bosch-semiconductor-llc-california-roseville",
           "kind": "announced_direct_funding"
         },
         {
           "id": "powerex",
           "title": "Powerex (Pennsylvania)",
-          "value": 3,
+          "value": 3.0,
           "url": "https://www.nist.gov/chips/powerex-pennsylvania-youngwood-0",
           "kind": "announced_direct_funding"
         },
         {
           "id": "globalfoundries",
           "title": "GlobalFoundries (New York)",
-          "value": 1450,
+          "value": 1450.0,
           "url": "https://www.nist.gov/chips/globalfoundries-new-york-malta",
           "kind": "announced_direct_funding"
         }
       ],
-      "verified_at": "2026-12-08T19:24:05.018172+00:00"
+      "verified_at": "2026-12-09T22:42:22.323489+00:00"
     }
   ]
 }
