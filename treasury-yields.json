@@ -1,10 +1,6 @@
 {
-  "checked_at": "2026-12-09T07:03:42.394422+00:00",
+  "checked_at": "2026-12-10T10:43:54.324483+00:00",
   "history": [
-    {
-      "date": "2026-07-30",
-      "value": 4.68
-    },
     {
       "date": "2026-07-31",
       "value": 4.75
@@ -360,14 +356,18 @@
     {
       "date": "2026-12-08",
       "value": 5.01
+    },
+    {
+      "date": "2026-12-09",
+      "value": 4.92
     }
   ],
   "indicator": {
     "key": "us10y",
-    "observed_at": "2026-12-08",
+    "observed_at": "2026-12-09",
     "status": "ok",
     "unit": "percent",
-    "value": 5.01
+    "value": 4.92
   },
   "schema_version": 1,
   "source": "U.S. Department of the Treasury",
