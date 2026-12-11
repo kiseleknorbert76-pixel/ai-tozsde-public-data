@@ -2,48 +2,48 @@
   "schema_version": 1,
   "status": "ok",
   "frequency": "weekly",
-  "observed_at": "2026-12-02",
-  "checked_at": "2026-12-10T19:39:55.314620+00:00",
+  "observed_at": "2026-12-09",
+  "checked_at": "2026-12-11T07:40:18.709150+00:00",
   "indicators": [
     {
       "key": "fed_assets",
-      "observed_at": "2026-12-02",
+      "observed_at": "2026-12-09",
       "provider": "Board of Governors of the Federal Reserve System, H.4.1 Factors Affecting Reserve Balances",
       "source_url": "https://www.federalreserve.gov/releases/h41/data/FRB_h41_xml.zip",
-      "retrieved_at": "2026-12-10T19:37:17.898935+00:00",
+      "retrieved_at": "2026-12-11T07:37:40.949153+00:00",
       "source_unit": "million_usd",
       "status": "ok",
       "unit": "million_usd",
-      "value": 6737773.0
+      "value": 6743107.0
     },
     {
       "key": "tga",
-      "observed_at": "2026-12-02",
+      "observed_at": "2026-12-09",
       "provider": "U.S. Treasury, Bureau of the Fiscal Service, FiscalData Daily Treasury Statement",
-      "source_url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/operating_cash_balance?filter=record_date:eq:2026-12-02&page[size]=50",
-      "retrieved_at": "2026-12-10T19:39:54.916926+00:00",
+      "source_url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/operating_cash_balance?filter=record_date:eq:2026-12-09&page[size]=50",
+      "retrieved_at": "2026-12-11T07:40:18.155998+00:00",
       "source_unit": "million_usd",
       "status": "ok",
       "unit": "million_usd",
-      "value": 944665.0
+      "value": 823025.0
     },
     {
       "key": "rrp_overnight",
-      "observed_at": "2026-12-02",
+      "observed_at": "2026-12-09",
       "provider": "Federal Reserve Bank of New York, Markets Data API (reverse repo operations)",
-      "source_url": "https://markets.newyorkfed.org/api/rp/reverserepo/propositions/search.json?startDate=2026-11-22&endDate=2026-12-02",
-      "retrieved_at": "2026-12-10T19:39:55.314579+00:00",
+      "source_url": "https://markets.newyorkfed.org/api/rp/reverserepo/propositions/search.json?startDate=2026-11-29&endDate=2026-12-09",
+      "retrieved_at": "2026-12-11T07:40:18.709102+00:00",
       "source_unit": "billion_usd",
       "status": "ok",
       "unit": "million_usd",
-      "value": 876.0
+      "value": 281.0
     }
   ],
   "liquidity": {
     "key": "fed_net_liquidity_proxy",
     "unit": "million_usd",
-    "observed_at": "2026-12-02",
-    "value": 5792232.0,
+    "observed_at": "2026-12-09",
+    "value": 5919801.0,
     "formula": "fed_assets - tga - rrp_overnight",
     "warning": "Own-formula proxy from same-Wednesday primary-source inputs; not an official Federal Reserve statistic",
     "attribution": "Board of Governors of the Federal Reserve System (H.4.1); U.S. Treasury FiscalData (DTS); Federal Reserve Bank of New York Markets Data API"
