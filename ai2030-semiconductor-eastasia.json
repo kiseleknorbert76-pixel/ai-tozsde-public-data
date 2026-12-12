@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-11T00:33:16.081684+00:00",
+  "checked_at": "2026-12-12T00:46:01.723959+00:00",
   "series": [
     {
       "id": "japan_output",
@@ -179,7 +179,7 @@
           "flag": "p"
         }
       ],
-      "verified_at": "2026-12-11T00:33:16.081684+00:00"
+      "verified_at": "2026-12-12T00:46:01.723959+00:00"
     },
     {
       "id": "china_ic",
@@ -204,7 +204,7 @@
           "source": "https://www.stats.gov.cn/english/PressRelease/202611/t20261117_1965883.html"
         }
       ],
-      "verified_at": "2026-12-11T00:33:16.081684+00:00"
+      "verified_at": "2026-12-12T00:46:01.723959+00:00"
     }
   ]
 }
