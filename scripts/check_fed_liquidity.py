@@ -11,6 +11,36 @@ FRED = "https://fred.stlouisfed.org/graph/fredgraph.csv?id="
 ALLOWED_SOURCES = {"fed_assets": (H41, FRED + "WALCL"), "tga": (H41, FRED + "WDTGAL"), "rrp_overnight": (RRP, FRED + "RRPONTSYD")}
 
 
+from urllib.parse import urlsplit, parse_qsl
+from datetime import date
+
+def valid_source(key, url, observed):
+    try:
+        date.fromisoformat(observed)
+        u = urlsplit(url)
+        if u.scheme != "https" or u.username or u.password or u.port or u.fragment:
+            return False
+        items = parse_qsl(u.query, keep_blank_values=True, strict_parsing=True)
+        q = dict(items)
+        if len(q) != len(items):
+            return False
+        if u.netloc == "www.federalreserve.gov":
+            return key in ("fed_assets", "tga") and u.path in ("/releases/h41/current/", "/releases/h41/data/FRB_h41_xml.zip") and not items
+        if u.netloc == "fred.stlouisfed.org":
+            return u.path == "/graph/fredgraph.csv" and q == {"id": {"fed_assets":"WALCL","tga":"WDTGAL","rrp_overnight":"RRPONTSYD"}.get(key)}
+        if u.netloc == "api.fiscaldata.treasury.gov":
+            return key == "tga" and u.path == "/services/api/fiscal_service/v1/accounting/dts/operating_cash_balance" and q == {"filter":"record_date:eq:"+observed,"page[size]":"50"}
+        if u.netloc == "markets.newyorkfed.org" and key == "rrp_overnight":
+            if u.path == "/api/rp/reverserepo/all/results/last/10.json":
+                return not items
+            if u.path == "/api/rp/reverserepo/propositions/search.json" and set(q) == {"startDate","endDate"}:
+                start, end = date.fromisoformat(q["startDate"]), date.fromisoformat(q["endDate"])
+                return end.isoformat() == observed and 0 <= (end-start).days <= 10
+        return False
+    except (ValueError, TypeError):
+        return False
+
+
 def verify(path, now=None):
     now = now or datetime.now(timezone.utc)
     payload = json.loads(Path(path).read_text(encoding="utf-8"))
@@ -34,7 +64,7 @@ def verify(path, now=None):
         key = row["key"]
         expected_sources = ALLOWED_SOURCES.get(key, ())
         value = row["value"]
-        if key in values or key not in ("fed_assets", "tga", "rrp_overnight") or row["observed_at"] != observed.isoformat() or row["source_url"] not in expected_sources or row["unit"] != "million_usd" or row["status"] != "ok" or type(value) not in (float, int) or not math.isfinite(value) or value < 0:
+        if key in values or key not in ("fed_assets", "tga", "rrp_overnight") or row["observed_at"] != observed.isoformat() or not valid_source(key, row["source_url"], observed.isoformat()) or row["unit"] != "million_usd" or row["status"] != "ok" or type(value) not in (float, int) or not math.isfinite(value) or value < 0:
             raise ValueError("invalid_indicator")
         values[key] = value
     if len(values) != 3:
