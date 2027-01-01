@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-12T23:19:03.556857+00:00",
+  "checked_at": "2027-01-01T00:53:46.436567+00:00",
   "series": [
     {
       "id": "japan_output",
@@ -176,16 +176,21 @@
         {
           "period": "2026-10",
           "value": 116.3,
+          "flag": ""
+        },
+        {
+          "period": "2026-11",
+          "value": 113.8,
           "flag": "p"
         }
       ],
-      "verified_at": "2026-12-12T23:19:03.556857+00:00"
+      "verified_at": "2027-01-01T00:53:46.436567+00:00"
     },
     {
       "id": "china_ic",
       "source": "https://www.stats.gov.cn/english/PressRelease/",
       "unit": "bn_pieces_monthly",
-      "status": "ok",
+      "status": "last_verified",
       "points": [
         {
           "period": "2026-09",
