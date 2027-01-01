@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-12T23:19:04.616193+00:00",
+  "checked_at": "2027-01-01T00:53:44.683897+00:00",
   "series": [
     {
       "id": "eu_adoption",
       "unit": "percent",
       "source": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_eb_ai?lang=EN&geo=EU27_2020&freq=A&size_emp=GE10&nace_r2=C10-S951_X_K&indic_is=E_AI_TANY&unit=PC_ENT&sinceTimePeriod=2021",
-      "status": "ok",
+      "status": "last_verified",
       "points": [
         {
           "period": "2021",
@@ -130,7 +130,7 @@
           "value": 4.9
         }
       ],
-      "verified_at": "2026-12-12T23:19:04.616193+00:00"
+      "verified_at": "2027-01-01T00:53:44.683897+00:00"
     },
     {
       "id": "model_compute",
@@ -162,9 +162,14 @@
           "period": "2025",
           "value": 24.571,
           "sample": 41
+        },
+        {
+          "period": "2026",
+          "value": 24.637,
+          "sample": 31
         }
       ],
-      "verified_at": "2026-12-12T23:19:04.616193+00:00"
+      "verified_at": "2027-01-01T00:53:44.683897+00:00"
     }
   ]
 }
