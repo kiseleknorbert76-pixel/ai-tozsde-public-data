@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2027-01-02T00:54:23.569682+00:00",
+  "checked_at": "2027-01-02T14:45:32.475308+00:00",
   "series": [
     {
       "id": "regional_generation",
@@ -241,7 +241,7 @@
         "eu": "2026-11",
         "china": "2026-11"
       },
-      "verified_at": "2027-01-02T00:54:23.569682+00:00"
+      "verified_at": "2027-01-02T14:45:32.475308+00:00"
     },
     {
       "id": "gao_disbursement",
@@ -261,7 +261,7 @@
           "source": "https://files.gao.gov/reports/GAO-26-109121/index.html"
         }
       ],
-      "verified_at": "2027-01-02T00:54:23.569682+00:00"
+      "verified_at": "2027-01-02T14:45:32.475308+00:00"
     }
   ]
 }
